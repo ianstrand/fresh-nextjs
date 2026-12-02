@@ -3,6 +3,9 @@
   "description": "A Stackbit Fresh theme built with Next.js",
   "version": "0.1.0",
   "license": "MIT",
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "dev": "next dev",
     "develop": "next dev",
