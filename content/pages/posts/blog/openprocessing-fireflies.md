@@ -45,7 +45,7 @@ This is an <a href="https://openprocessing.org/sketch/3075528" target="_blank">a
 <h4 align="center">
 <a href="https://openprocessing.org/sketch/3075528" target="_blank">[Live Example]</a>
 </h4>
-<iframe src="https://openprocessing.org/sketch/3075528/embed/?plusEmbedHash=2e9d8300&userID=48787&plusEmbedTitle=true&show=sketch" width="80%" height="400" style="margin-bottom: 2em;"></iframe>
+<iframe src="https://openprocessing.org/sketch/3075528/embed/?plusEmbedHash=2e9d8300&userID=48787&plusEmbedFullscreen=true&show=sketch" width="80%" height="400" style="margin-bottom: 2em;"></iframe>
 Move the mouse to control the lantern, and the fireflies will follow it around the screen.
 <br />
 <br />
