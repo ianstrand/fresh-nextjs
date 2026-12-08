@@ -42,6 +42,8 @@ layout: post
 
 ### This is a starter website that uses routing.
 I created this project using React App (hosted with Netlify). I used routing to build an application with multiple page routes, which can be accessed by clicking on the links in the header, body, or footer.
+
+<em>Note: This was a class exercise in setting up page routes, so the pages use placeholder content.</em>
 <br />
 <br />
 <h4 align="center"><a href="https://webd171-7.netlify.app/" target="_blank">[Link to live example]</a></h4>
