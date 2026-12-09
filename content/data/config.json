@@ -66,13 +66,6 @@
                 "style": "icon",
                 "icon_class": "codepen",
                 "new_window": true
-            },
-            {
-                "label": "Twitter",
-                "url": "https://twitter.com/strandoutmedia",
-                "style": "icon",
-                "icon_class": "twitter",
-                "new_window": true
             }
         ],
         "has_navb": true,
@@ -92,6 +85,6 @@
         ]
     },
     "footer": {
-        "content": "&copy; 2022 Ian Strand. Please feel free to take and modify code samples. <br/ > Site adapted from Stackbit template using NextJS and SCSS.</a><br/ ><br/ ><div class=\"footer-container\"><div><a href=\"mailto:ian@ianstrand.com/?utm_source=deployed-footer\" target=\"_blank\">ian@ianstrand.com</a></div><div>2020 &emsp; <a href=\"https://strandian.com/?utm_source=deployed-footer\" target=\"_blank\">strandian.com</a></div><div>"
+        "content": "&copy; 2026 Ian Strand. Please feel free to take and modify code samples. <br/ > Site adapted from Stackbit template using NextJS and SCSS.<br/ ><br/ ><div class=\"footer-container\"><div><a href=\"/contact/\">Contact</a></div><div>2020 &emsp; <a href=\"https://strandian.com/\" target=\"_blank\">strandian.com</a></div></div>"
     }
 }
