@@ -72,6 +72,9 @@ export default class Body extends React.Component {
                     {seoExtra}
                     <link href="https://fonts.googleapis.com/css?family=Roboto:400,400i,700,700i|Source+Sans+Pro|IBM+Plex+Sans&display=swap" rel="stylesheet" />
                     {favicon && <link rel="icon" href={withPrefix(favicon)} />}
+                    <link rel="icon" href={withPrefix('/favicon.ico')} sizes="any" />
+                    <link rel="icon" href={withPrefix('/icon.svg')} type="image/svg+xml" />
+                    <link rel="apple-touch-icon" href={withPrefix('/apple-touch-icon.png')} />
                     <body className={classNames(`palette-${palette}`, `style-${layoutStyle}`)} />
                 </Helmet>
                 <div id="page" className="site">

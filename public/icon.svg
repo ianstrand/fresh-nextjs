@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Ian Strand hexagon icon</title>
+  <path d="M2.50 16 L9.25 4.31 H22.75 L29.50 16 L22.75 27.69 H9.25 Z" fill="#E84D49" stroke="#E84D49" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="11.75" cy="12.15" r="3.05" fill="#FFF"/>
+  <circle cx="15" cy="18.6" r="3.4" fill="#FFF"/>
+</svg>
