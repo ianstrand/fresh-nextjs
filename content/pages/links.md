@@ -147,7 +147,7 @@ Blog Posts
 
 <a href="https://strandian.com/SDCCD/webd167/coursework/lessons/ch02/registration.php" target="_blank">https://strandian.com/SDCCD/webd167/coursework/lessons/ch02/registration.php</a> <br />Registration Form - blog
 
-<a href="https://openprocessing.org/sketch/3075528" target="_blank">https://openprocessing.org/sketch/3075528</a> <br />OpenProcessing Sketch - blog
+<a href="https://openprocessing.org/sketch/3079852" target="_blank">https://openprocessing.org/sketch/3079852</a> <br />OpenProcessing Sketch - blog
 
 <a href="https://openprocessing.org/sketch/193833" target="_blank">https://openprocessing.org/sketch/193833</a> <br />OpenProcessing Sketch 2 - blog
 
